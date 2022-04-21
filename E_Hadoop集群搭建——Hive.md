@@ -155,12 +155,12 @@ vi hive-site.xml
 配置七
 <property> 
 	<name>hive.querylog.location</name> 
-	<value>/opt/apache-hive-2.3.4-bin/tmp</value> 
+	<value>hive的文件路径/tmp</value> 
 </property>
 配置七
 <property> 
 	<name>hive.server2.logging.operation.log.location</name> 
-	<value>/opt/apache-hive-2.3.4-bin/tmp/operation_logs</value> 
+	<value>hive的文件路径/tmp/operation_logs</value> 
 </property>
 ```
 
