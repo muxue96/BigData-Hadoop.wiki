@@ -1,5 +1,3 @@
-# Hadoop集群搭建-全分布式
-
 ### 解压Hadoop安装包
 
 ```bash
