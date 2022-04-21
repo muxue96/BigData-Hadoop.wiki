@@ -1,7 +1,3 @@
-### 下载地址
-
-[https://www.scala-lang.org/](https://www.scala-lang.org/)
-
 ### 解压scala安装包
 
 ```bash
