@@ -128,7 +128,7 @@ hadoop namenode -format #只在master执行
 ### 启动hadoop集群
 
 ```bash
-**start-all.sh
+start-all.sh
 (已配环境变量，在任意路径都可以执行)
 (如果有问题：先stop-all.sh再检查修改)
 ```
