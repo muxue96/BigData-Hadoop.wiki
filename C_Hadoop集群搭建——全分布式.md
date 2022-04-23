@@ -150,7 +150,7 @@ hadoop fs -ls -R / #查看目录
 在浏览器输入：主机IP:50070 #出现图中内容则为成功(点击Datanodes)
 ```
 
-![Untitled](Hadoop%E9%9B%86%E7%BE%A4%E6%90%AD%E5%BB%BA-%E5%85%A8%E5%88%86%E5%B8%83%E5%BC%8F%20f6c7f23fb0c949c38b02ab5be728b0b4/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/90905777/164878800-1939d7f7-736a-40f6-b135-701dd339977f.png)
 
 ### 关闭hadoop集群
 
