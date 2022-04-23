@@ -220,7 +220,7 @@ vi yarn-site.xml
 添加下面内容
 <!--每个任务最多可用内存,单位MB,默认8182MB -->
 <property>
-				<name>yarn.scheduler.maximum-allocation-mb</name>
+	<name>yarn.scheduler.maximum-allocation-mb</name>
         <value>9216</value>
 </property>
 <!--每个任务最shao可用内存 -->
@@ -236,7 +236,7 @@ vi yarn-site.xml
 #下面的不添加也行
 <!--是否启动一个线程检查每个任务正使用的物理内存量，如果任务超出分配值，则直接将其杀掉，默认是true -->
 <property>
-				<name>yarn.nodemanager.pmem-check-enabled</name>
+	<name>yarn.nodemanager.pmem-check-enabled</name>
         <value>false</value>
 </property>
 <!--是否启动一个线程检查每个任务正使用的虚拟内存量，如果任务超出分配值，则直接将其杀掉，默认是true -->
