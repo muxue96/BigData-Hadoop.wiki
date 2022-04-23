@@ -40,8 +40,7 @@ cd /root/spark
 ```jsx
 在浏览器输入：主机IP：8080 #出现图中内容则为成功
 ```
-
-![Untitled](Hadoop%E9%9B%86%E7%BE%A4%E6%90%AD%E5%BB%BA-Spark%207859698aed3642ada6d6c1fbfa9425e4/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/90905777/164878884-71d9808c-0cee-4224-b4d6-1ea6ad22dab6.png)
 
 ### 启动spark-shell命令行
 
@@ -141,8 +140,7 @@ cd /root/spark/sbin
 ```jsx
 在浏览器输入：主机IP：8080 #出现图中内容则为成功
 ```
-
-![Untitled](Hadoop%E9%9B%86%E7%BE%A4%E6%90%AD%E5%BB%BA-Spark%207859698aed3642ada6d6c1fbfa9425e4/Untitled%201.png)
+![Untitled 1](https://user-images.githubusercontent.com/90905777/164878891-e23be5a6-032b-4b6f-83aa-668a8ce98248.png)
 
 ### 进入spark-shell命令行
 
@@ -294,8 +292,7 @@ cd /root/spark/sbin
 ```jsx
 在浏览器输入：主机IP:8080 #出现图中内容则为成功
 ```
-
-![Untitled](Hadoop%E9%9B%86%E7%BE%A4%E6%90%AD%E5%BB%BA-Spark%207859698aed3642ada6d6c1fbfa9425e4/Untitled%201.png)
+![Untitled 1](https://user-images.githubusercontent.com/90905777/164878901-c6378ef0-7112-4b29-a1a0-37dd73f08ccb.png)
 
 ### 启动spark交互命令行
 
