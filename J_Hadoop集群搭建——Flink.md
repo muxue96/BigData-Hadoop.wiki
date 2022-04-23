@@ -153,7 +153,7 @@ cd /root/flink
 如果上面没有改端口的话，默认是8081端口
 ```
 
-![Untitled](Hadoop%E9%9B%86%E7%BE%A4%E6%90%AD%E5%BB%BA-Flink%205fa69f8f6cbf4a1f8c1420947ec10b92/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/90905777/164878935-5a71f566-a657-4368-9f55-5193cca3d562.png)
 
 ### 进入fink-shell命令行
 
