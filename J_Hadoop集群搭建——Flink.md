@@ -1,3 +1,9 @@
+### 下载地址
+
+```bash
+[https://archive.apache.org/dist/flink/](https://archive.apache.org/dist/flink/)
+（下载flink-1.10.2-bin-scala_2.11.tgz）
+```
 ## Local模式
 
 ### 解压flink安装包
