@@ -1,3 +1,10 @@
+### 下载地址
+
+```bash
+https://www.scala-lang.org/download/all.html
+（下载scala-2.11.8.tgz）
+```
+
 ### 解压scala安装包
 
 ```bash
@@ -7,7 +14,7 @@ tar -zxvf /root/soft/scala的安装包 -C /root
 ### 修改文件名
 
 ```bash
-mv /root/scala原文件名 /root/修改后的文件名
+mv /root/scala原文件名 /root/修改后的文件名（这里我是改为scala）
 ```
 
 ### 配置环境变量
