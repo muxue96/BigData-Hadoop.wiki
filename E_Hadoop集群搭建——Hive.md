@@ -82,6 +82,13 @@ systemctl enable mysqld.service
 
 ## 安装Hive
 
+### 下载地址
+
+```bash
+[https://archive.apache.org/dist/hive/](https://archive.apache.org/dist/hive/)
+（下载apache-hive-2.3.4-bin.tar.gz）
+```
+
 ### 解压hive安装包
 
 ```bash
@@ -91,13 +98,13 @@ tar -zxvf /root/soft/hive安装包 -C /root/
 ### 修改文件名
 
 ```bash
-mv /root/hive原文件名 /root/修改后的文件名
+mv /root/hive原文件名 /root/修改后的文件名（这里我是改为hive）
 ```
 
 ### 配置环境变量
 
 ```bash
-vi /etc/profile
+vim /etc/profile
 添加下面内容
 export HIVE_HOME=hive的文件路径
 export PATH=$HIVE_HOME/bin:$PATH
@@ -117,13 +124,13 @@ cd /root/hive/conf
 #拷贝hive-site.xml
 cp hive-default.xml.template hive-site.xml
 #修改配置文件
-vi hive-site.xml
+vim hive-site.xml
 
 (找到name相同的地方把value改)
 配置一
 <property>
         <name>javax.jdo.option.ConnectionURL</name>
-        <value>jdbc:mysql://主节点名:3306/hive_db?createDatabaseIfNotExist=true</value>
+        <value>jdbc:mysql://主节点名:3306/hive_db?createDatabaseIfNotExist=true&amp;useSSL=false</value>
 </property>
 配置二
 <property>
@@ -157,27 +164,30 @@ vi hive-site.xml
 	<name>hive.querylog.location</name> 
 	<value>hive的文件路径/tmp</value> 
 </property>
-配置七
+配置八
 <property> 
 	<name>hive.server2.logging.operation.log.location</name> 
 	<value>hive的文件路径/tmp/operation_logs</value> 
 </property>
 ```
 
-### 把mysql驱动包放到hive下的lib目录下
+### 把mysql驱动包放到hive的lib目录下
 
 ```bash
-cd /root/hive/lib #切换到hive下的lib目录下
+#切换到hive的lib目录下
+cd /root/hive/lib
 rz(导入mysql驱动包)
 ```
 
 ### 配置hive-env.sh
 
 ```bash
-配置hive-env.sh
-cd /root/hive/conf #切换到hive的conf目录下
-cp hive-env.sh.template hive-env.sh #拷贝hive-env.sh
-vi hive-env.sh #修改配置文件
+#切换到hive的conf目录下
+cd /root/hive/conf 
+#拷贝hive-env.sh
+cp hive-env.sh.template hive-env.sh
+#修改配置文件
+vim hive-env.sh
 添加下面内容
 export JAVA_HOME=jdk的路径
 export HADOOP_HOME=hadoop的路径
