@@ -1,3 +1,5 @@
+---
+
 注：在进行所有的的Hadoop组件安装之前，先在第一台机器上的root目录下创建一个soft文件夹。soft用来存放安装包。
 
 ## 配置ip地址
@@ -5,7 +7,7 @@
 ### 修改ifcfg-ens33文件
 
 ```bash
-vi /etc/sysconfig/network-scripts/ifcfg-ens33
+vim /etc/sysconfig/network-scripts/ifcfg-ens33
 添加下面内容
 ONBOOT=yes
 BOOTPROTO=static
@@ -20,15 +22,18 @@ DNS1=8.8.8.8
 
 ```bash
 service network restart
-(三台机器都要修改)
+(三台机器都要执行)
 ```
 
 ## 修改主机名
 
 ```bash
 hostnamectl set-hostname 主机名
-(三台机器都要修改)
-bash(刷新主机名)
+(三台机器都要执行)
+
+#刷新主机名
+bash或者reboot(重启)
+(三台机器都要执行)
 ```
 
 ## ip映射
@@ -57,7 +62,7 @@ ssh-copy-id 第三台机器
 ```bash
 systemctl stop firewalld
 systemctl disable firewalld #关闭开机重启
-(三台机器都要修改)
+(三台机器都要执行)
 ```
 
 ## 时钟同步
@@ -92,29 +97,17 @@ tar -zxvf /root/soft/jdk安装包 -C /root
 ### 修改文件名
 
 ```bash
-mv /root/jdk原文件名 /root/修改后的文件名
+mv /root/jdk原文件名 /root/修改后的文件名（这里我是改为jdk）
 ```
 
 ### 配置环境变量
 
 ```bash
-vi /etc/profile
+vim /etc/profile
 在文件最后添加下面内容
 export JAVA_HOME=jdk的文件路径
 export PATH=$PATH:$JAVA_HOME/bin
 export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar
-```
-
-### 刷新环境变量文件
-
-```bash
-source /etc/profile
-```
-
-### 查看jdk是否配置完成
-
-```bash
-java -version
 ```
 
 ### 分发jdk文件和环境变量文件
@@ -124,5 +117,18 @@ scp -r /root/jdk root@slave1:/root
 scp -r /root/jdk root@slave2:/root
 scp /etc/profile root@slave1:/etc
 scp /etc/profile root@slave2:/etc
-(分发完环境变量文件后要都要刷新环境变量source /etc/profile)
+```
+
+### 刷新环境变量
+
+```bash
+source /etc/profile
+(三台机器都要执行)
+```
+
+### 查看jdk是否配置完成
+
+```bash
+java -version
+(显示java的版本信息则成功)
 ```
