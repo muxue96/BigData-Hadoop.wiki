@@ -59,7 +59,7 @@ scp /etc/profile root@slave1:/etc
 scp /etc/profile root@slave2:/etc
 ```
 
-### 创建myid
+### 创建myid文件
 
 ```bash
 在主机1执行以下操作：
