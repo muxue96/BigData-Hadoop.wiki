@@ -1,3 +1,10 @@
+### 下载地址
+
+```bash
+[https://archive.apache.org/dist/hadoop/common/](https://archive.apache.org/dist/hadoop/common/)
+（下载hadoop-2.7.7.tar.gz）
+```
+
 ### 解压Hadoop安装包
 
 ```bash
@@ -7,22 +14,16 @@ tar -zxvf /root/soft/hadoop安装包 -C /root
 ### 修改文件名
 
 ```bash
-mv /root/hadoop原文件名 /root/修改后的文件名
+mv /root/hadoop原文件名 /root/修改后的文件名（这里我是改为hadoop）
 ```
 
 ### 配置环境变量
 
 ```bash
-vi /etc/profile
+vim /etc/profile
 添加下面内容
 export HADOOP_HOME=hadoop的文件路径
 export PATH=$PATH:$HADOOP_HOME/bin:$HADOOP_HOME/sbin
-```
-
-### 刷新环境变量
-
-```bash
-source /etc/profile
 ```
 
 ### 切换到hadoop的配置文件目录下
@@ -34,19 +35,20 @@ cd /root/hadoop/etc/hadoop
 ### 配置hadoop-env.sh
 
 ```bash
-vi hadoop-env.sh
+vim hadoop-env.sh
+#修改内容
 export JAVA_HOME=jdk的文件路径（找到这一行更改）
 ```
 
 ### 配置core-site.xml
 
 ```bash
-vi core-site.xml
-添加下面内容
+vim core-site.xml
+#添加下面内容
 <configuration>
         <property>
                 <name>fs.defaultFS</name>
-                <value>hdfs://主机名:9000</value>
+                <value>hdfs://主机1名:9000</value>
         </property>
         <property>
                 <name>hadoop.tmp.dir</name>
@@ -58,8 +60,8 @@ vi core-site.xml
 ### 配置hdfs-site.xml
 
 ```bash
-vi hdfs-site.xml
-添加下面内容
+vim hdfs-site.xml
+#添加下面内容
 <configuration>
         <property>
                 <name>dfs.replication</name>
@@ -73,8 +75,8 @@ vi hdfs-site.xml
 ```bash
 #拷贝mapred-site.xml文件
 cp mapred-site.xml.template mapred-site.xml
-vi mapred-site.xml
-添加下面内容
+vim mapred-site.xml
+#添加下面内容
 <configuration>
         <property>
                 <name>mapreduce.framework.name</name>
@@ -86,8 +88,8 @@ vi mapred-site.xml
 ### 配置yarn-site.xml
 
 ```bash
-vi yarn-site.xml
-添加下面内容
+vim yarn-site.xml
+#添加下面内容
 <configuration>
         <property>
                 <name>yarn.nodemanager.aux-services</name>
@@ -99,11 +101,13 @@ vi yarn-site.xml
 ### 配置slaves
 
 ```bash
-vi slaves
+vim slaves
+#修改内容
 把localhost改为
-master #第一台主机名
-slave1 #第二主台机名
-slave2 #第三台主机名
+master
+slave1
+slave2
+(master、slave1、slave2分别为主机1名、主机2名、主机3名)
 ```
 
 ### 分发hadoop和环境变量文件
@@ -113,7 +117,13 @@ scp -r /root/hadoop root@slave1:/root
 scp -r /root/hadoop root@slave2:/root
 scp /etc/profile root@slave1:/etc
 scp /etc/profile root@slave2:/etc
-(分发完环境变量文件后要都要刷新环境变量source /etc/profile)
+```
+
+### 刷新环境变量
+
+```bash
+source /etc/profile
+(三台机器都要执行)
 ```
 
 ### 初始化Hadoop
@@ -135,6 +145,10 @@ start-all.sh
 
 ```bash
 jps（3台都检查一下）
+
+master的进程：NodeManager、NameNode、DataNode、SecondaryNameNode、ResourceManager
+slave1的进程：DataNode、NodeManager
+slave2的进程：DataNode、NodeManager
 ```
 
 ### 验证hadoop命令可用
@@ -150,7 +164,7 @@ hadoop fs -ls -R / #查看目录
 在浏览器输入：主机IP:50070 #出现图中内容则为成功(点击Datanodes)
 ```
 
-![Untitled](https://user-images.githubusercontent.com/90905777/164878800-1939d7f7-736a-40f6-b135-701dd339977f.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d7133ad-fc50-4a51-8c62-21aa279a43b3/Untitled.png)
 
 ### 关闭hadoop集群
 
