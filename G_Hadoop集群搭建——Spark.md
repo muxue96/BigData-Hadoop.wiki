@@ -51,7 +51,8 @@ cd /root/spark
 在浏览器输入：主机IP：8080 #出现图中内容则为成功
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a0a8545b-9d7c-4358-bb29-4860a44fd11c/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/90905777/168121518-1793475e-8d3a-42b4-8e3e-b092c640abc6.png)
+
 
 ### 启动spark-shell命令行
 
@@ -152,7 +153,8 @@ cd /root/spark/sbin
 在浏览器输入：主机IP：8080 #出现图中内容则为成功
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/08bb3705-3a5c-4734-be1f-113c42eddca9/Untitled.png)
+![Untitled (1)](https://user-images.githubusercontent.com/90905777/168121314-72a0393d-5805-42a6-9c3d-8d2ca1f2ab37.png)
+
 
 ### 进入spark-shell命令行
 
@@ -232,7 +234,7 @@ vi yarn-site.xml
 添加下面内容
 <!--每个任务最多可用内存,单位MB,默认8182MB -->
 <property>
-				<name>yarn.scheduler.maximum-allocation-mb</name>
+	<name>yarn.scheduler.maximum-allocation-mb</name>
         <value>9216</value>
 </property>
 <!--每个任务最shao可用内存 -->
@@ -248,7 +250,7 @@ vi yarn-site.xml
 #下面的不添加也行
 <!--是否启动一个线程检查每个任务正使用的物理内存量，如果任务超出分配值，则直接将其杀掉，默认是true -->
 <property>
-				<name>yarn.nodemanager.pmem-check-enabled</name>
+	<name>yarn.nodemanager.pmem-check-enabled</name>
         <value>false</value>
 </property>
 <!--是否启动一个线程检查每个任务正使用的虚拟内存量，如果任务超出分配值，则直接将其杀掉，默认是true -->
@@ -305,7 +307,8 @@ cd /root/spark/sbin
 在浏览器输入：主机IP:8080 #出现图中内容则为成功
 ```
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/08bb3705-3a5c-4734-be1f-113c42eddca9/Untitled.png)
+![Untitled (2)](https://user-images.githubusercontent.com/90905777/168121339-68a7db23-6d40-4416-8c7c-f1b1db7d19e4.png)
+
 
 ### 启动spark交互命令行
 
