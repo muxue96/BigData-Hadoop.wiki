@@ -1,3 +1,13 @@
+---
+
+### 下载地址
+
+```bash
+https://archive.apache.org/dist/spark/spark-2.1.1/
+（下载spark-2.0.0-bin-hadoop2.7.tgz）
+注：搭建的时候直接按照Standalone模式搭建就行
+```
+
 ## Local模式
 
 ### 解压Spark安装包
@@ -9,7 +19,7 @@ tar -zxvf /root/soft/spark安装包 -C /root
 ### 修改文件名
 
 ```bash
-mv /root/spark原文件名 /root/修改后的文件名
+mv /root/spark原文件名 /root/修改后的文件名（这里我是改为spark）
 ```
 
 ### 配置spark-env.sh
@@ -40,7 +50,8 @@ cd /root/spark
 ```jsx
 在浏览器输入：主机IP：8080 #出现图中内容则为成功
 ```
-![Untitled](https://user-images.githubusercontent.com/90905777/164878884-71d9808c-0cee-4224-b4d6-1ea6ad22dab6.png)
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a0a8545b-9d7c-4358-bb29-4860a44fd11c/Untitled.png)
 
 ### 启动spark-shell命令行
 
@@ -70,7 +81,7 @@ tar -zxvf /root/soft/spark安装包 -C /root/
 ### 修改文件名
 
 ```bash
-mv /root/spark原文件名 /root/修改后的文件名
+mv /root/spark原文件名 /root/修改后的文件名（这里我是改为spark）
 ```
 
 ### 配置spark-env.sh
@@ -140,7 +151,8 @@ cd /root/spark/sbin
 ```jsx
 在浏览器输入：主机IP：8080 #出现图中内容则为成功
 ```
-![Untitled 1](https://user-images.githubusercontent.com/90905777/164878891-e23be5a6-032b-4b6f-83aa-668a8ce98248.png)
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/08bb3705-3a5c-4734-be1f-113c42eddca9/Untitled.png)
 
 ### 进入spark-shell命令行
 
@@ -176,7 +188,7 @@ tar -zxvf /root/soft/spark安装包 -C /root
 ### 修改文件名
 
 ```bash
-mv /root/spark原文件名 /root/修改后的文件名
+mv /root/spark原文件名 /root/修改后的文件名（这里我是改为spark）
 ```
 
 ### 配置spark-env.sh
@@ -220,7 +232,7 @@ vi yarn-site.xml
 添加下面内容
 <!--每个任务最多可用内存,单位MB,默认8182MB -->
 <property>
-	<name>yarn.scheduler.maximum-allocation-mb</name>
+				<name>yarn.scheduler.maximum-allocation-mb</name>
         <value>9216</value>
 </property>
 <!--每个任务最shao可用内存 -->
@@ -236,7 +248,7 @@ vi yarn-site.xml
 #下面的不添加也行
 <!--是否启动一个线程检查每个任务正使用的物理内存量，如果任务超出分配值，则直接将其杀掉，默认是true -->
 <property>
-	<name>yarn.nodemanager.pmem-check-enabled</name>
+				<name>yarn.nodemanager.pmem-check-enabled</name>
         <value>false</value>
 </property>
 <!--是否启动一个线程检查每个任务正使用的虚拟内存量，如果任务超出分配值，则直接将其杀掉，默认是true -->
@@ -292,7 +304,8 @@ cd /root/spark/sbin
 ```jsx
 在浏览器输入：主机IP:8080 #出现图中内容则为成功
 ```
-![Untitled 1](https://user-images.githubusercontent.com/90905777/164878901-c6378ef0-7112-4b29-a1a0-37dd73f08ccb.png)
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/08bb3705-3a5c-4734-be1f-113c42eddca9/Untitled.png)
 
 ### 启动spark交互命令行
 
