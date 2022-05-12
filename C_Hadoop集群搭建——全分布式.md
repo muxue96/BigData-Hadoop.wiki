@@ -163,8 +163,7 @@ hadoop fs -ls -R / #查看目录
 ```jsx
 在浏览器输入：主机IP:50070 #出现图中内容则为成功(点击Datanodes)
 ```
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d7133ad-fc50-4a51-8c62-21aa279a43b3/Untitled.png)
+![Untitled](https://user-images.githubusercontent.com/90905777/168120728-03f42deb-8d86-4ae4-be75-7c2468109a3e.png)
 
 ### 关闭hadoop集群
 
