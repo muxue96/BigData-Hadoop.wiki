@@ -50,7 +50,7 @@ server.3=slave2:2888:3888
 mkdir /root/zookeeper/data
 ```
 
-### 分发server.properties文件和环境变量文件
+### 分发zookeeper文件和环境变量文件
 
 ```bash
 scp -r /root/zookeeper root@slave1:/root/
