@@ -43,7 +43,7 @@ delete.topic.enable=true
 host.name=master#（master为主机1名）
 ```
 
-### 分发server.properties文件和环境变量文件
+### 分发kafka文件和环境变量文件
 
 ```bash
 scp -r /root/kafka root@slave1:/root/
