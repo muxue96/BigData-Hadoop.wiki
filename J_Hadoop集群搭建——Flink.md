@@ -58,7 +58,7 @@ cd /root/flink
 ### 解压flink
 
 ```bash
-	tar -zxvf /root/soft/flink安装包 -C /root
+tar -zxvf /root/soft/flink安装包 -C /root
 ```
 
 ### 修改文件名
