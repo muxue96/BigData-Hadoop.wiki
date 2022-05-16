@@ -41,11 +41,6 @@ source /etc/profile
 (如果端口不冲突，就不用改)
 ```
 
-### 刷新环境变量
-
-```bash
-source /etc/profile
-```
 
 ### 启动flink-shell命令行
 
